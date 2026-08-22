@@ -1,2 +1,19 @@
 # minimax-TicTacToe
 
+## What is this?
+A Tic-Tac-Toe game with an AI opponent that never loses.
+
+## Why is it interesting?
+This AI uses the minimax algorithm. So what is a minimax AI, you would ask? It's an AI that simulates every possible sequence of future moves, assumes both players play optimally, and scores each of its own possible moves based on the best guaranteed outcome. It plays whichever move gives the highest score.
+
+## Status
+- Board: state, move validation, win/draw detection, undo
+- minimax + findBestMove, verified against the take-the-win and must-block scenarios, and confirmed unbeatable in all games
+- Terminal-based playable game
+
+## Building
+Requires a C++17 compiler.
+
+
+## How to play?
+You are "X" and the AI is "O". Enter a row and a col (0-2 each) when prompted. The AI cannot be beaten — correct minimax play on Tic-Tac-Toe guarantees at worst a draw for either side.
