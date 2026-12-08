@@ -11,8 +11,12 @@ This AI uses the minimax algorithm. So what is a minimax AI, you would ask? It's
 - minimax + findBestMove, verified against the take-the-win and must-block scenarios, and confirmed unbeatable in all games
 - Terminal-based playable game
 
-## Building
-Requires a C++17 compiler.
+## Build and run
+Requires a C++17 compiler and CMake.
+
+cmake -S . -B build
+cmake --build build
+./build/NAME
 
 
 ## How to play?
