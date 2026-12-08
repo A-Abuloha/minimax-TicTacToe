@@ -12,11 +12,18 @@ This AI uses the minimax algorithm. So what is a minimax AI, you would ask? It's
 - Terminal-based playable game
 
 ## Build and run
+
 Requires a C++17 compiler and CMake.
 
+```
 cmake -S . -B build
 cmake --build build
-./build/NAME
+```
+
+Then run the game:
+
+- Linux/macOS: `./build/TicTacToeAI`
+- Windows: `build\Debug\TicTacToeAI.exe` (or `build\TicTacToeAI.exe`)
 
 
 ## How to play?
