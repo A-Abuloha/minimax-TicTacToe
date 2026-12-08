@@ -8,7 +8,7 @@ This AI uses the minimax algorithm. So what is a minimax AI, you would ask? It's
 
 ## Status
 - Board: state, move validation, win/draw detection, undo
-- minimax + findBestMove, verified against the take-the-win and must-block scenarios, and confirmed unbeatable in all games
+- minimax + findBestMove: takes a winning move when one exists and blocks the opponent's winning move. Minimax searches the full game tree, so the AI never loses; the best a human player can get is a draw.
 - Terminal-based playable game
 
 ## Build and run
